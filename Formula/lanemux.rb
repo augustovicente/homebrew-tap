@@ -1,25 +1,25 @@
 class Lanemux < Formula
   desc "A local OpenAI-compatible AI gateway with selectable cost modes"
   homepage "https://github.com/augustovicente/lanemux#readme"
-  version "0.1.0"
+  version "0.1.1"
   if OS.mac?
     if Hardware::CPU.arm?
-      url "https://github.com/augustovicente/lanemux/releases/download/v0.1.0/lanemux-aarch64-apple-darwin.tar.xz"
-      sha256 "cee21ebf7845c77c05ebaac96ca7b03d3a889e700e82520db4a8fdccbcad57b5"
+      url "https://github.com/augustovicente/lanemux/releases/download/v0.1.1/lanemux-aarch64-apple-darwin.tar.xz"
+      sha256 "609997484c94ad21926097a69e590453fd773893830b76b2c8f738a57232aa53"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/augustovicente/lanemux/releases/download/v0.1.0/lanemux-x86_64-apple-darwin.tar.xz"
-      sha256 "55f37d2add0d1b6389cf8434d4ca3a68321cbe90d20a810d06721fedf1c4b287"
+      url "https://github.com/augustovicente/lanemux/releases/download/v0.1.1/lanemux-x86_64-apple-darwin.tar.xz"
+      sha256 "2c8b09fa1d1ae3bcc1a5d90ce2694990c9df03dd75fe6cbf4e70a742702ff65e"
     end
   end
   if OS.linux?
     if Hardware::CPU.arm?
-      url "https://github.com/augustovicente/lanemux/releases/download/v0.1.0/lanemux-aarch64-unknown-linux-gnu.tar.xz"
-      sha256 "a53ef165715e40b8c42a106908a02b1603eae60fd6782b3bf77384c7b2cc119b"
+      url "https://github.com/augustovicente/lanemux/releases/download/v0.1.1/lanemux-aarch64-unknown-linux-gnu.tar.xz"
+      sha256 "f4c2d73ae11aa796d11abec1b9f6913dfd3660c6ec4317a17d0fab89b9bf009c"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/augustovicente/lanemux/releases/download/v0.1.0/lanemux-x86_64-unknown-linux-gnu.tar.xz"
-      sha256 "0ff1a063bc510063a58cb83883012b1aae087e0b775a52387c067c8ec4bb2f84"
+      url "https://github.com/augustovicente/lanemux/releases/download/v0.1.1/lanemux-x86_64-unknown-linux-gnu.tar.xz"
+      sha256 "c4cdfe0c957e948760c18874e7ed7da2557095a4e7c1cc955ec066debe486b71"
     end
   end
   license "MIT"
@@ -49,11 +49,11 @@ class Lanemux < Formula
   def install
     if OS.mac? && Hardware::CPU.arm?
       bin.install "lanemux"
-      bin.install "lanemux-apple" if File.exist?("lanemux-apple")
+      bin.install "lanemux-apple"
     end
     if OS.mac? && Hardware::CPU.intel?
       bin.install "lanemux"
-      bin.install "lanemux-apple" if File.exist?("lanemux-apple")
+      bin.install "lanemux-apple"
     end
     if OS.linux? && Hardware::CPU.arm?
       bin.install "lanemux"
