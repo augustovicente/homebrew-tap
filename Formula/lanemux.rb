@@ -1,25 +1,25 @@
 class Lanemux < Formula
   desc "A local OpenAI-compatible AI gateway with selectable cost modes"
   homepage "https://github.com/augustovicente/lanemux#readme"
-  version "0.1.2"
+  version "0.1.3"
   if OS.mac?
     if Hardware::CPU.arm?
-      url "https://github.com/augustovicente/lanemux/releases/download/v0.1.2/lanemux-aarch64-apple-darwin.tar.xz"
-      sha256 "c2d9f0bd8771926f25bbdbdd1da2a5d4760337ddf111639bb790a7fbdaaeb94c"
+      url "https://github.com/augustovicente/lanemux/releases/download/v0.1.3/lanemux-aarch64-apple-darwin.tar.xz"
+      sha256 "9692fecfd76e647f097c1768a807c61f61ad4942e614b1510e7dce749e1fa21e"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/augustovicente/lanemux/releases/download/v0.1.2/lanemux-x86_64-apple-darwin.tar.xz"
-      sha256 "ec7165b4c8b5e14096c8748067f203473ff89fb45bfc4b1fc2e6343f1c7d1aa0"
+      url "https://github.com/augustovicente/lanemux/releases/download/v0.1.3/lanemux-x86_64-apple-darwin.tar.xz"
+      sha256 "8bacb746b0d6cb01121134f90153c32874e6eddfc1a39c120b590f94cf3c62ba"
     end
   end
   if OS.linux?
     if Hardware::CPU.arm?
-      url "https://github.com/augustovicente/lanemux/releases/download/v0.1.2/lanemux-aarch64-unknown-linux-gnu.tar.xz"
-      sha256 "d0fe98bf762e95423288336e49d35c228564dec0753753585cda49b2e4061dea"
+      url "https://github.com/augustovicente/lanemux/releases/download/v0.1.3/lanemux-aarch64-unknown-linux-gnu.tar.xz"
+      sha256 "188efed558ea2e4eb39b4a81089d6d1bd6e5ad1501a282a0f3bfac8fb2540019"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/augustovicente/lanemux/releases/download/v0.1.2/lanemux-x86_64-unknown-linux-gnu.tar.xz"
-      sha256 "bc4f64eb8aeaa303c8d473f40a3b87eab53f812355e05a192d97e93b04112634"
+      url "https://github.com/augustovicente/lanemux/releases/download/v0.1.3/lanemux-x86_64-unknown-linux-gnu.tar.xz"
+      sha256 "46185d36c7221525ad22a0ef4b8bfd9645e1c21220a1d42532b9f529677fc236"
     end
   end
   license "MIT"
